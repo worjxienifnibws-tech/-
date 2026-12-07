@@ -2,8 +2,8 @@
 header('Content-Type: application/json; charset=utf-8');
 
 // ⚠️ ВПИШИТЕ СВОИ ДАННЫЕ:
-$BOT_TOKEN = 'ВАШ_ТОКЕН_ОТ_BOTFATHER';
-$CHAT_ID   = 'ВАШ_CHAT_ID';
+$BOT_TOKEN = '8433673351:AAFnw2EUQ_pc8BU49stipu9wkK0sp8R6SDE';
+$CHAT_ID   = '';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
